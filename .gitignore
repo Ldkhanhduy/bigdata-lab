@@ -1,0 +1,40 @@
+# === Jupyter Notebook ===
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# === Virtual Environment ===
+.venv/
+venv/
+env/
+
+# === Docker ===
+# Không commit các file volume hoặc cache Docker
+docker-data/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# === Output ===
+work/output/*
+!work/output/.gitkeep
+
+# === Biến môi trường ===
+.env.local

@@ -1,0 +1,9 @@
+services:
+ pyspark-jupyter:
+   image: jupyter/pyspark-notebook
+   container_name: pyspark-jupyter
+   ports:
+     - "8888:8888"
+     - "4040:4040"
+   volumes:
+     - ./work:/home/jovyan/work
